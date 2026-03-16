@@ -1,4 +1,3 @@
-````markdown
 # TraceTwin ESG
 
 TraceTwin ESG is an interactive what-if simulator for food manufacturers that helps decision-makers explore how operational choices impact **financial performance, operational risk, and sustainability outcomes**.
@@ -126,7 +125,6 @@ The app surfaces:
 │   ├── 04_data_checks
 │   └── 05_team_handoff
 └── README.md
-````
 
 ## How It Works
 
@@ -222,7 +220,4 @@ With support from:
 
 This project was built as a hackathon prototype for educational and demonstration purposes.
 
-```
-
-2. a **more technical README** with setup instructions and architecture diagrams.
 ```
