@@ -126,6 +126,8 @@ The app surfaces:
 │   └── 05_team_handoff
 └── README.md
 
+```
+
 ## How It Works
 
 1. Real FDA recall data is ingested into Databricks.
