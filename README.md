@@ -221,5 +221,3 @@ With support from:
 ## License
 
 This project was built as a hackathon prototype for educational and demonstration purposes.
-
-```
